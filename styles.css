@@ -2,6 +2,36 @@ body, p {
     margin: 0;
 }
 
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter-VariableFont_slnt,wght.ttf");
+    font-weight: 100 900;
+}
+
+.text-preset-1 {
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.text-preset-2 {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.text-preset-2-bold {
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
 main {
     display: flex;
     justify-content: center;
@@ -17,6 +47,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: 24px;
+    color: #FFFFFF;
 }
 
 .card .links {
@@ -25,4 +56,20 @@ main {
     gap: 16px;
     width: 100%;
     text-align: center;
+}
+
+.person-name {
+    color: #ffffff;
+}
+
+.person-location {
+    color: #C4F82A
+}
+
+.card .links p {
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
 }
