@@ -1,3 +1,28 @@
 body, p {
     margin: 0;
 }
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #141414;
+    min-height: 100vh;
+}
+
+.card {
+    width: 384px;
+    background-color: #1f1f1f;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.card .links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    text-align: center;
+}
